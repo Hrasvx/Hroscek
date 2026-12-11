@@ -17,3 +17,6 @@ VEZAVE:
 | 10 | bon še napiso |
 | 13 | bon še napiso |
 | 14 | bon še napiso |
+
+# Slika plošče
+![Prva_vezava](Slike/plosca.jpg)
