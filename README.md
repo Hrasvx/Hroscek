@@ -19,4 +19,4 @@ VEZAVE:
 | 14 | bon še napiso |
 
 # Slika plošče
-<img src="Slike/plosca.webp" alt="Prva vezava" width="600">
+<img src="Slike/plosca.webp" alt="Prva vezava" width="300">
