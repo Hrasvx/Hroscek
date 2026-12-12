@@ -46,4 +46,4 @@ Robot pridobiva napajanje iz 3V 2000mAh Li-Po baterije, ki je povezana na 5V reg
 - [ ] Pritrjevanje ohišja
 
 ## Slike
-<img src="Slike/plosca.webp" alt="Prva vezava" width="300">
+<img src="Slike/plosca.webp" alt="Prva vezava" width="300"> <img src=Slike/plosca_ohisje.webp alt="plosca na ohisju" width="300">
